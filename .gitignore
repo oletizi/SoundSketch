@@ -1,0 +1,5 @@
+KiCad local history and automatic backups
+.history/
+*-backups/
+*.kicad_pcb.zip
+*.kicad_sch.zip
