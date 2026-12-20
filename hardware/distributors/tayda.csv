@@ -1,0 +1,10 @@
+SKU,Quantity,Description,Designators
+A-1310,10,20-pin female header 2.54 mm (Daisy Seed socket),"J6,J7"
+A-2969,30,"10 k linear pot, 16 mm, PCB mount, 6.35 mm round shaft","POT1,POT2,POT3,POT4,POT5,POT6"
+A-3187,15,"Mini toggle SPDT ON-OFF-ON, solder lugs","SW1,SW2,SW3"
+A-1091,10,"Footswitch SPST momentary, soft touch (wired to pads)","FS1,FS2"
+A-261,20,LED 3 mm red,"LED1,LED2"
+A-5165,5,125B aluminium enclosure,
+A-5608,30,Knob for 6.35 mm round shaft,
+A-661,10,"3 mm LED bezel, chrome",
+A-6729,5,"DC power jack 2.1 mm, panel mount (wired to Pwr pads)",

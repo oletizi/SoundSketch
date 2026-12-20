@@ -1,0 +1,33 @@
+Designators,Per pedal,Order qty (5 pedals),Description,Manufacturer,Mfr part number,Tayda SKU,Buy from,Note
+U4,1,5,"Optoisolator, logic output, 6-pin SMD (MIDI in)",Everlight,H11L1S(TA),,Mouser or Digi-Key,Upstream's part. onsemi H11L1SR2M is the same device if Everlight is short.
+U3,1,5,"Dual audio op-amp, SOIC-8",Texas Instruments,OPA1652AIDR,,Mouser or Digi-Key,
+U2,1,5,"Quad op-amp, SOIC-14",Microchip,MCP6004T-I/SL,,Mouser or Digi-Key,
+U7,1,5,"Dual op-amp, SOIC-8",Microchip,MCP6002T-I/SN,,Mouser or Digi-Key,
+"U5,U6",2,10,"Solid-state relay 1 Form A, SOP-4",IXYS/Littelfuse,CPC1018NTR,,Mouser or Digi-Key,
+U1,1,5,"5 V LDO regulator, SOT-223",STMicroelectronics,LD1117S50CTR,,Mouser or Digi-Key,
+"K1,K2",2,10,"DPDT signal relay 5 V coil, SMD",Omron,G6K-2G-Y DC5,,Mouser or Digi-Key,
+Q1,1,5,"NPN transistor, SOT-23",onsemi,MMBT2222ALT1G,,Mouser or Digi-Key,"Substitute for upstream's SS8050 (Changjiang, LCSC-only). 40 V / 600 mA; same SOT-23 B-E-C pinout as the board's Q_NPN_BEC symbol (pin 1 B, 2 E, 3 C)."
+D1,1,5,"Schottky diode 1 A, SOD-123",Diodes Inc,1N5819HW-7-F,,Mouser or Digi-Key,"Substitute for upstream's 1N5817W (TWGMC, LCSC-only). 40 V 1 A Schottky, SOD-123; slightly higher forward drop than a 1N5817."
+D2,1,5,"Switching diode, SOD-123",Diodes Inc,1N4148W-7-F,,Mouser or Digi-Key,Upstream's 1N4148W from a major maker.
+"D3,D4",2,10,"Rectifier diode 1 kV 1 A, SOD-123F",Diodes Inc,RS1MWF-7,,Mouser or Digi-Key,"Substitute for upstream's 1N4007W (Jingdao, LCSC-only). 1000 V 1 A in SOD-123F, the board's footprint; fast recovery, which is fine for its relay-coil flyback duty."
+"C1,C4,C7,C8,C11,C12,C15,C16",8,40,10 uF 25 V X5R 0805,Samsung,CL21A106KAYNNNE,,Mouser or Digi-Key,
+"C2,C3,C5,C6,C13,C14,C17",7,40,100 nF 50 V X7R 0805,Yageo,CC0805KRX7R9BB104,,Mouser or Digi-Key,
+"C9,C10",2,10,2.2 nF 50 V C0G 0805,Samsung,CL21C222JBFNNNE,,Mouser or Digi-Key,
+"R1,R2,R4,R5,R9,R10,R11,R12,R15,R16,R18",11,60,2 M 1% 0805,Yageo,RC0805FR-072ML,,Mouser or Digi-Key,"Yageo in place of upstream's UNI-ROYAL (LCSC-only); same value, size, tolerance."
+"R3,R6",2,10,100 k 1% 0805,Yageo,RC0805FR-07100KL,,Mouser or Digi-Key,As above.
+"R7,R8",2,10,3.3 k 1% 0805,Yageo,RC0805FR-073K3L,,Mouser or Digi-Key,As above.
+"R21,R22,R23,R24,R25",5,30,1 k 1% 0805,Yageo,RC0805FR-071KL,,Mouser or Digi-Key,As above.
+R20,1,10,470 R 1% 0805,Yageo,RC0805FR-07470RL,,Mouser or Digi-Key,As above.
+R17,1,10,220 R 1% 0805,Yageo,RC0805FR-07220RL,,Mouser or Digi-Key,As above.
+"R13,R14",2,10,100 R 1% 0805,Yageo,RC0805FR-07100RL,,Mouser or Digi-Key,As above.
+"J2,J4,J5,J9",4,20,"1/4in TRS jack, PCB (audio in/out, expression, MIDI)",Neutrik,NMJ6HCD2,,Mouser or Digi-Key,
+"J6,J7",2,10,20-pin female header 2.54 mm (Daisy Seed socket),Tayda,,A-1310,Tayda,Mouser/Digi-Key alternative: Sullins PPTC201LFBN-RC.
+"POT1,POT2,POT3,POT4,POT5,POT6",6,30,"10 k linear pot, 16 mm, PCB mount, 6.35 mm round shaft",Alpha,,A-2969,Tayda,"Alpha RV16AF-41-15R1-B10K. Footprint: 3 pins in a row at 5 mm, 1.5 mm holes. Upstream does not state the taper; linear assumed."
+"SW1,SW2,SW3",3,15,"Mini toggle SPDT ON-OFF-ON, solder lugs",Dailywell,,A-3187,Tayda,ON-OFF-ON because the firmware reads an UP and a DOWN input per switch (include/soundsketch.h). Lug pitch on the board is about 4.7 mm.
+"FS1,FS2",2,10,"Footswitch SPST momentary, soft touch (wired to pads)",Tayda,,A-1091,Tayda,
+"LED1,LED2",2,20,LED 3 mm red,Tayda,,A-261,Tayda,3 mm as in the parent DaisySeedProjects 125B build; confirm against the hole size in upstream's Tayda drill template.
+,1,5,125B aluminium enclosure,Tayda,,A-5165,Tayda,Upstream links a Tayda custom-drill template for this box (README.md); ordering it drilled replaces this plain one.
+,6,30,Knob for 6.35 mm round shaft,Tayda,,A-5608,Tayda,Any 6.35 mm knob fits; this is one choice.
+,2,10,"3 mm LED bezel, chrome",Tayda,,A-661,Tayda,
+,1,5,"DC power jack 2.1 mm, panel mount (wired to Pwr pads)",Tayda,,A-6729,Tayda,Standard pedal jack; wire it centre-negative.
+,1,5,Daisy Seed 65 MB,Electro-Smith,,,Electro-Smith,"Not sold by Mouser, Digi-Key or Tayda as far as was found; buy from Electro-Smith or a synth shop."

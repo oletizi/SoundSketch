@@ -1,0 +1,23 @@
+Manufacturer Part Number,Manufacturer,Quantity,Customer Reference,Description
+H11L1S(TA),Everlight,5,U4,"Optoisolator, logic output, 6-pin SMD (MIDI in)"
+OPA1652AIDR,Texas Instruments,5,U3,"Dual audio op-amp, SOIC-8"
+MCP6004T-I/SL,Microchip,5,U2,"Quad op-amp, SOIC-14"
+MCP6002T-I/SN,Microchip,5,U7,"Dual op-amp, SOIC-8"
+CPC1018NTR,IXYS/Littelfuse,10,"U5,U6","Solid-state relay 1 Form A, SOP-4"
+LD1117S50CTR,STMicroelectronics,5,U1,"5 V LDO regulator, SOT-223"
+G6K-2G-Y DC5,Omron,10,"K1,K2","DPDT signal relay 5 V coil, SMD"
+MMBT2222ALT1G,onsemi,5,Q1,"NPN transistor, SOT-23"
+1N5819HW-7-F,Diodes Inc,5,D1,"Schottky diode 1 A, SOD-123"
+1N4148W-7-F,Diodes Inc,5,D2,"Switching diode, SOD-123"
+RS1MWF-7,Diodes Inc,10,"D3,D4","Rectifier diode 1 kV 1 A, SOD-123F"
+CL21A106KAYNNNE,Samsung,40,"C1,C4,C7,C8,C11,C12,C15,C16",10 uF 25 V X5R 0805
+CC0805KRX7R9BB104,Yageo,40,"C2,C3,C5,C6,C13,C14,C17",100 nF 50 V X7R 0805
+CL21C222JBFNNNE,Samsung,10,"C9,C10",2.2 nF 50 V C0G 0805
+RC0805FR-072ML,Yageo,60,"R1,R2,R4,R5,R9,R10,R11,R12,R15,R16,R18",2 M 1% 0805
+RC0805FR-07100KL,Yageo,10,"R3,R6",100 k 1% 0805
+RC0805FR-073K3L,Yageo,10,"R7,R8",3.3 k 1% 0805
+RC0805FR-071KL,Yageo,30,"R21,R22,R23,R24,R25",1 k 1% 0805
+RC0805FR-07470RL,Yageo,10,R20,470 R 1% 0805
+RC0805FR-07220RL,Yageo,10,R17,220 R 1% 0805
+RC0805FR-07100RL,Yageo,10,"R13,R14",100 R 1% 0805
+NMJ6HCD2,Neutrik,20,"J2,J4,J5,J9","1/4in TRS jack, PCB (audio in/out, expression, MIDI)"
